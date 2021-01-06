@@ -2,7 +2,7 @@ Welcome to the decide-tinto-votaciones wiki!
 
 Los miembros del grupo somos:
 
-* Lizseth Katherine Esqueen Saavedra
+* Lizseth Katherine Esquen Saavedra
 * Francisco Javier Sánchez Mateos
 * Jaime Lucas Lozano
 * Luis Pardo López
