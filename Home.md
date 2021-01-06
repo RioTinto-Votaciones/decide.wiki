@@ -1,4 +1,4 @@
-Welcome to the decide wiki!
+Welcome to the decide-tinto-votaciones wiki!
 
 Los miembros del grupo somos:
 
