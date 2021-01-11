@@ -1,1 +1,1 @@
-L
+Como propuesta de cambio para el subsistema votaciones, proponemos 
