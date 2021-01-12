@@ -2,7 +2,7 @@ Realizaremos la integración continua con la herramienta Travis CI, para ello in
 
 Vamos desglosando el contenido de este fichero:
 
-<code> 
+`
 language: python
 python:
 - '3.6'
@@ -36,4 +36,4 @@ before_script:
 script:
 - python manage.py test
 addons:
-  postgresql: '9.6' </code>
+  postgresql: '9.6' `
