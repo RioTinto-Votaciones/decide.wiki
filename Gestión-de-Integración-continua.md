@@ -1,1 +1,1 @@
-Realizaremos la integración continua con la herramienta Travis CI, para ello incluiremos un archivo .travis.yml para indicar al entorno virtual de Travis Ci cuales serán las dependencias a instalar, la versión de Python, de Django, así como un soporte de base de datos 
+Realizaremos la integración continua con la herramienta Travis CI, para ello incluiremos un archivo .travis.yml para indicar al entorno virtual de Travis CI cuales serán las dependencias a instalar, la versión de Python, de Django, así como un soporte de base de datos 
