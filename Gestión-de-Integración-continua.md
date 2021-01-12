@@ -2,8 +2,7 @@ Realizaremos la integración continua con la herramienta Travis CI, para ello in
 
 Vamos desglosando el contenido de este fichero:
 
-``language: python``
-python:
+``language: python
 - '3.6'
 branches:
   only:
@@ -35,4 +34,4 @@ before_script:
 script:
 - python manage.py test
 addons:
-  postgresql: '9.6' ``
+  postgresql: '9.6'``
