@@ -3,4 +3,12 @@ Realizaremos la integración continua con la herramienta Travis CI, para ello in
 Vamos desglosando el contenido de este fichero:
 
 <syntaxhighlight lang="yaml">
+language: python
+python:
+- '3.6'
+branches:
+  only:
+  - master
+  - develop
 
+</syntaxhighlight lang="yaml">
