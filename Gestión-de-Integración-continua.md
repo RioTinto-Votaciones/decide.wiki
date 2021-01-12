@@ -11,4 +11,4 @@ branches:
   - master
   - develop
 ```
-
+Aquí podemos ver que le indicamos a la máquina que use Python versión 3.6, que lance cuando se haga cambios en las ramas master y develop 
