@@ -6,29 +6,104 @@ Los miembros del grupo somos:
   <tr>
     <th>Apellidos</th>
     <th>Nombre</th>
+    <th>Horas</th>
+    <th>Commits</th>
+    <th>Incremento</th>
   </tr>
   <tr>
     <td>Esquen Saavedra</td>
     <td>Lizseth Katherine</td>
+    <td>3</td>
+    <td>3</td>
+    <td>3</td>
   </tr>
 <tr>
     <td>Pardo López</td>
     <td>Luis</td>
+    <td>3</td>
+    <td>3</td>
+    <td>3</td>
   </tr>
 <tr>
     <td>Sanchez Mateos</td>
     <td>Francisco Javier</td>
+    <td>3</td>
+    <td>3</td>
+    <td>3</td>
 </tr>
 <tr>
     <td>Lucas Lozano</td>
     <td>Jaime</td>
+    <td>3</td>
+    <td>3</td>
+    <td>3</td>
 </tr>
 <tr>
     <td>Regadera Mejías</td>
     <td>José Francisco</td>
+    <td>3</td>
+    <td>3</td>
+    <td>3</td>
 </tr>
 </table>
 
 El grupo de trabajo ha optado por la opción de trabajar por parejas. Se han asignado parejas de programadores a las distintas tareas del proyecto, para así dar la posibilidad a los miembros del equipo de recibir ayuda de otro a la hora de realizarlas. 
 
 El reparto se ha hecho de manera equitativa, asignando a cada pareja las tareas que esta consideraba que podía desarrollar mejor, quedando cada tarea a cargo de una pareja distinta. Además, cada miembro del equipo ha de trabajar en 2 tareas, según el reparto, así que la carga de trabajo es igual para cada integrante.
+
+<h3>Descripción del sistema</h3>
+El subsistema desarrollado ha sido votaciones. Este subsistema se compone de votaciones y preguntas que un usuario que aparezca en el censo puede votar desde cabina.
+Los incrementos añadidos han sido: preguntas con orden, preguntas de sí o no, url personalizable, almacenar tally, political party. Las preguntas con orden pueden crearse y añadirse a la votación. Las preguntas de sí o no se crean como si fuera una pregunta aparte. La url es un campo que debe añadirse al crear la votación para que poder acceder a la votación desde la url elegida. El almacenar tally crea 2 ficheros al ejecutarlo: un fichero txt con el recuento y otro fichero zip que contiene ese txt. Political party te permite crear un partido político para añadirselo a la votación.
+
+<h3>Entorno de desarrollo</h3>
+El entorno que hemos usado ha sido el visual code, Xubuntu18.04, subsistema Linux para Windows y virtualbox. Para hacer funcionar el subsistema hay que clonar el repositorio dentro de un directorio vacio, seguidamente deberá crear un entorno virtual de python con el comando:
+python -m venv <nombre>
+Una vez, hecho esto realizará: source <nombre>/bin/activate
+Después deberá dirigirse al directorio donde se encuentre el local_settings.example.py y copiarlo pero con el nombre de local_settings.py: 
+
+ALLOWED_HOSTS = ["*"]
+
+# Modules in use, commented modules that you won't use
+MODULES = [
+	'authentication',
+	'base',
+	'booth',
+	'census',
+	'mixnet',
+	'postproc',
+	'store',
+	'visualizer',
+	'voting',
+]
+
+APIS = {
+	'authentication': 'http://localhost:8000',
+	'base': 'http://localhost:8000',
+	'booth': 'http://localhost:8000',
+	'census': 'http://localhost:8000',
+	'mixnet': 'http://localhost:8000',
+	'postproc': 'http://localhost:8000',
+	'store': 'http://localhost:8000',
+	'visualizer': 'http://localhost:8000',
+	'voting': 'http://localhost:8000',
+}
+
+BASEURL = 'http://localhost:8000'
+
+DATABASES = {
+	'default': {
+    	'ENGINE': 'django.db.backends.postgresql',
+    	'NAME': '<Nombre de la base de datos>',
+    	'USER': '<Nombre del usuario dueño de la base de datos>',
+    	'PASSWORD': '<Contraseña del usuario>',
+    	'HOST': 'localhost',
+    	'PORT': '5432',
+	}
+}
+
+# number of bits for the key, all auths should use the same number of bits
+KEYBITS = 256
+
+STATIC_URL = '/static/'
+
+Una vez, hecho el local_settings.py con los cambios pertinentes; se debe hace un ./manage.py migrate y un ./manage.py runserver para correrlo en localhost desde ubuntu. En caso de usar una máquina virtual, el procedimiento es el mismo pero usando al final ./manage.py runserver 0:8000 
