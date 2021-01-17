@@ -28,7 +28,7 @@ Los miembros del grupo somos:
     <td>Sanchez Mateos</td>
     <td>Francisco Javier</td>
     <td>29</td>
-    <td>17</td>
+    <td>14</td>
     <td>El sistema permite rellenar un campo por lo que se redirigirá a la votación</td>
 </tr>
 <tr>
