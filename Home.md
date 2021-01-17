@@ -13,37 +13,37 @@ Los miembros del grupo somos:
   <tr>
     <td>Esquen Saavedra</td>
     <td>Lizseth Katherine</td>
-    <td>3</td>
-    <td>3</td>
-    <td>3</td>
+    <td>26</td>
+    <td>4</td>
+    <td>El sistema permite crear preguntas para poner el orden de preferencia</td>
   </tr>
 <tr>
     <td>Pardo López</td>
     <td>Luis</td>
-    <td>3</td>
-    <td>3</td>
-    <td>3</td>
+    <td>26</td>
+    <td>6</td>
+    <td>El sistema permite crear preguntas de sí o no</td>
   </tr>
 <tr>
     <td>Sanchez Mateos</td>
     <td>Francisco Javier</td>
-    <td>3</td>
-    <td>3</td>
-    <td>3</td>
+    <td>29</td>
+    <td>17</td>
+    <td>El sistema permite rellenar un campo por lo que se redirigirá a la votación</td>
 </tr>
 <tr>
     <td>Lucas Lozano</td>
     <td>Jaime</td>
-    <td>3</td>
-    <td>3</td>
-    <td>3</td>
+    <td>27</td>
+    <td>17</td>
+    <td>El sistema permite crear partidos políticos para añadirlo a la votación</td>
 </tr>
 <tr>
     <td>Regadera Mejías</td>
     <td>José Francisco</td>
-    <td>3</td>
-    <td>3</td>
-    <td>3</td>
+    <td>27</td>
+    <td>8</td>
+    <td>El sistema tras hacer un tally crea 2 ficheros un txt y un zip</td>
 </tr>
 </table>
 
