@@ -61,49 +61,50 @@ python -m venv <nombre>
 Una vez, hecho esto realizará: source <nombre>/bin/activate
 Después deberá dirigirse al directorio donde se encuentre el local_settings.example.py y copiarlo pero con el nombre de local_settings.py: 
 
-<p>ALLOWED_HOSTS = ["*"] </p>
+```ALLOWED_HOSTS = ["*"] 
 
 
-<p>MODULES = [ </p>
-	<p>'authentication', </p>
-	<p>'base', </p>
-	<p>'booth', </p>
-	<p>'census', </p>
-	<p>'mixnet', </p> 
-	<p>'postproc', </p>
-	<p>'store', </p> 
-	<p>'visualizer', </p>
-	<p>'voting', </p> 
-<p> ] </p>
+MODULES = [ 
+	'authentication',
+	'base',
+	'booth',
+	'census',
+	'mixnet',
+	'postproc',
+	'store',
+	'visualizer',
+	'voting',
+]
 
-<p> APIS = { </p>
-	<p> 'authentication': 'http://localhost:8000', </p>
-	<p> 'base': 'http://localhost:8000', </p>
-	<p> 'booth': 'http://localhost:8000', </p>
-	<p> 'census': 'http://localhost:8000', </p> 
-	<p> 'mixnet': 'http://localhost:8000', </p>
-	<p> 'postproc': 'http://localhost:8000', </p>
-	<p> 'store': 'http://localhost:8000', </p> 
-	<p> 'visualizer': 'http://localhost:8000', </p>
-	<p> 'voting': 'http://localhost:8000', </p>
-<p> } </p>
+APIS = {
+	'authentication': 'http://localhost:8000',
+	'base': 'http://localhost:8000',
+	'booth': 'http://localhost:8000',
+	'census': 'http://localhost:8000', 
+	'mixnet': 'http://localhost:8000',
+	'postproc': 'http://localhost:8000',
+	'store': 'http://localhost:8000',
+	'visualizer': 'http://localhost:8000',
+	'voting': 'http://localhost:8000',
+}
 
-<p> BASEURL = 'http://localhost:8000' </p>
+BASEURL = 'http://localhost:8000'
 
-<p> DATABASES = { </p>
-	<p>'default': { </p>
-    	<p>'ENGINE': 'django.db.backends.postgresql', </p>
-    	<p>'NAME': '<Nombre de la base de datos>', </p>
-    	<p>'USER': '<Nombre del usuario dueño de la base de datos>', </p>
-    	<p>'PASSWORD': '<Contraseña del usuario>', </p>
-    	<p>'HOST': 'localhost', </p>
-    	<p>'PORT': '5432', </p>
-	<p> } </p>
-<p>} </p>
+DATABASES = {
+	'default': {
+    	'ENGINE': 'django.db.backends.postgresql',
+    	'NAME': '<Nombre de la base de datos>',
+    	'USER': '<Nombre del usuario dueño de la base de datos>',
+    	'PASSWORD': '<Contraseña del usuario>',
+    	'HOST': 'localhost',
+    	'PORT': '5432',
+	}
+}
 
-<p> # number of bits for the key, all auths should use the same number of bits </p>
-<p> KEYBITS = 256 </p>
+# number of bits for the key, all auths should use the same number of bits </p>
+KEYBITS = 256
 
-<p> STATIC_URL = '/static/' </p>
+STATIC_URL = '/static/'
+```
 
 Una vez, hecho el local_settings.py con los cambios pertinentes; se debe hace un ./manage.py migrate y un ./manage.py runserver para correrlo en localhost desde ubuntu. En caso de usar una máquina virtual, el procedimiento es el mismo pero usando al final ./manage.py runserver 0:8000 
