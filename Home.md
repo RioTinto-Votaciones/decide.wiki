@@ -61,7 +61,8 @@ python -m venv <nombre>
 Una vez, hecho esto realizará: source <nombre>/bin/activate
 Después deberá dirigirse al directorio donde se encuentre el local_settings.example.py y copiarlo pero con el nombre de local_settings.py: 
 
-```ALLOWED_HOSTS = ["*"] 
+```
+ALLOWED_HOSTS = ["*"] 
 
 
 MODULES = [ 
