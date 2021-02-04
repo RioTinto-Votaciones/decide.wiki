@@ -5,45 +5,47 @@ Para desarrollar nuestra aplicación, una vez completada al 100% la rama develop
     
 * Actualización del requirements.txt:
 
-<p>Django==2.0</p>
-<p>pycryptodome==3.6.6</p>
-<p>djangorestframework==3.7.7</p>
-<p>django-cors-headers==2.1.0</p>
-<p>requests==2.18.4</p>
-<p>django-filter==1.1.0</p>
-<p>psycopg2==2.8.4</p>
-<p>django-rest-swagger==2.2.0</p>
-<p>coverage==4.5.2</p>
-<p>django-nose==1.4.6</p>
-<p>jsonnet==0.12.1</p>
-
+```
+Django==2.0
+pycryptodome==3.6.6
+djangorestframework==3.7.7
+django-cors-headers==2.1.0
+requests==2.18.4
+django-filter==1.1.0
+psycopg2==2.8.4
+django-rest-swagger==2.2.0
+coverage==4.5.2
+django-nose==1.4.6
+jsonnet==0.12.1
+```
 
     
 * Cambio al local_settings.py:
 
-<p>DATABASES = { </p>
-<p>    'default': { </p>
-<p>        'ENGINE': 'django.db.backends.postgresql', </p>
-<p>     'NAME': 'decide', </p>
-<p>        'USER': 'decide', </p>
-<p>        'PASSWORD':'decide', </p>
-<p>        'HOST': 'localhost', </p>
-<p>        'PORT': 5432, </p>
-<p>    } </p>
-<p>} </p>
+```
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+     'NAME': 'decide',
+        'USER': 'decide',
+        'PASSWORD':'decide',
+        'HOST': 'localhost',
+        'PORT': 5432,
+    }
+}
 
-<p>BASEURL = 'http://localhost:8000' </p>
+BASEURL = 'http://localhost:8000'
 
-<p>APIS = { </p>
-<p>    'authentication': 'http://localhost:8000', </p>
-<p>    'base': 'http://localhost:8000', </p>
-<p>    'booth': 'http://localhost:8000', </p>
-<p>    'census': 'http://localhost:8000', </p>
-<p>    'mixnet': 'http://localhost:8000', </p>
-<p>    'postproc': 'http://localhost:8000', </p> 
-<p>    'store': 'http://localhost:8000', </p>
-<p>    'visualizer': 'http://localhost:8000', </p>
-<p>    'voting': 'http://localhost:8000', </p>
-<p>} </p>
-
+APIS = {
+    'authentication': 'http://localhost:8000',
+    'base': 'http://localhost:8000',
+    'booth': 'http://localhost:8000',
+    'census': 'http://localhost:8000',
+    'mixnet': 'http://localhost:8000',
+    'postproc': 'http://localhost:8000', 
+    'store': 'http://localhost:8000',
+    'visualizer': 'http://localhost:8000',
+    'voting': 'http://localhost:8000',
+}
+```
 
