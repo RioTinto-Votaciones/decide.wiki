@@ -12,4 +12,4 @@ Para llevar a cabo el ejercicio de cambio el equipo:
 
 5. Efectuará un push al repositorio de github
 
-6. Hará un merge a la rama develop
+6. Hará un merge a la rama develop, en caso de que el repositorio tenga tal rama. En caso contrario, se hará directamente a master/main, ya que se habrá comprobado el funcionamiento correcto del sistema tras aplicar el cambio.
