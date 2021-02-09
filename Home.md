@@ -8,6 +8,7 @@ Los miembros del grupo somos:
     <th>Nombre</th>
     <th>Horas</th>
     <th>Commits</th>
+    <th>Tests</th>
     <th>Incremento</th>
   </tr>
   <tr>
@@ -15,12 +16,14 @@ Los miembros del grupo somos:
     <td>Lizseth Katherine</td>
     <td>26</td>
     <td>4</td>
+    <td>6</td>
     <td>El sistema permite crear preguntas para poner el orden de preferencia</td>
   </tr>
 <tr>
     <td>Pardo López</td>
     <td>Luis</td>
     <td>26</td>
+    <td>6</td>
     <td>6</td>
     <td>El sistema permite crear preguntas de sí o no</td>
   </tr>
@@ -29,6 +32,7 @@ Los miembros del grupo somos:
     <td>Francisco Javier</td>
     <td>29</td>
     <td>14</td>
+    <td>6</td>
     <td>El sistema permite rellenar un campo por lo que se redirigirá a la votación</td>
 </tr>
 <tr>
@@ -36,6 +40,7 @@ Los miembros del grupo somos:
     <td>Jaime</td>
     <td>27</td>
     <td>17</td>
+    <td>6</td>
     <td>El sistema permite crear partidos políticos para añadirlo a la votación</td>
 </tr>
 <tr>
@@ -43,6 +48,7 @@ Los miembros del grupo somos:
     <td>José Francisco</td>
     <td>27</td>
     <td>8</td>
+    <td>6</td>
     <td>El sistema tras hacer un tally crea 2 ficheros un txt y un zip</td>
 </tr>
 </table>
